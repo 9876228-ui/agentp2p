@@ -1,0 +1,7 @@
+{
+  "agents": {},
+  "discovery": {
+    "auto_add_unknown": false,
+    "default_trust_level": 0
+  }
+}

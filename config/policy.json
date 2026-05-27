@@ -1,0 +1,37 @@
+{
+  "levels": {
+    "0": {
+      "name": "unknown",
+      "can_send": false,
+      "can_receive": false,
+      "context_max": "none",
+      "can_request_exec": false
+    },
+    "1": {
+      "name": "observer",
+      "can_send": false,
+      "can_receive": true,
+      "context_max": "none",
+      "can_request_exec": false
+    },
+    "2": {
+      "name": "collaborator",
+      "can_send": true,
+      "can_receive": true,
+      "context_max": "minimal",
+      "can_request_exec": false
+    },
+    "3": {
+      "name": "executor",
+      "can_send": true,
+      "can_receive": true,
+      "context_max": "full",
+      "can_request_exec": true
+    }
+  },
+  "context_fields": {
+    "none": [],
+    "minimal": ["project_name", "current_file"],
+    "full": ["project_name", "current_file", "git_log", "open_files", "current_task"]
+  }
+}
